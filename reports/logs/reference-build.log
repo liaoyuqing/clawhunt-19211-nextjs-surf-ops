@@ -1,0 +1,121 @@
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 21.1s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                      167 B         106 kB
+├ ƒ /_not-found                            988 B         103 kB
+├ ƒ /api/audit                             183 B         102 kB
+├ ƒ /api/auth/login                        183 B         102 kB
+├ ƒ /api/auth/logout                       183 B         102 kB
+├ ƒ /api/enrollments/[id]/cancel           183 B         102 kB
+├ ƒ /api/enrollments/[id]/confirm          183 B         102 kB
+├ ƒ /api/enrollments/[id]/decline          183 B         102 kB
+├ ƒ /api/gear                              183 B         102 kB
+├ ƒ /api/gear/[id]/status                  183 B         102 kB
+├ ƒ /api/health                            183 B         102 kB
+├ ƒ /api/me                                183 B         102 kB
+├ ƒ /api/rentals                           183 B         102 kB
+├ ƒ /api/rentals/[id]/return               183 B         102 kB
+├ ƒ /api/schedule/generate                 183 B         102 kB
+├ ƒ /api/sessions                          183 B         102 kB
+├ ƒ /api/sessions/[id]                     183 B         102 kB
+├ ƒ /api/sessions/[id]/cancel              183 B         102 kB
+├ ƒ /api/sessions/[id]/capacity            183 B         102 kB
+├ ƒ /api/sessions/[id]/enroll              183 B         102 kB
+├ ƒ /api/sessions/[id]/invite              183 B         102 kB
+├ ƒ /api/sessions/[id]/reassign            183 B         102 kB
+├ ƒ /api/students                          183 B         102 kB
+├ ƒ /api/templates                         183 B         102 kB
+├ ƒ /api/templates/[id]                    183 B         102 kB
+├ ƒ /api/test/clock                        183 B         102 kB
+├ ƒ /api/test/reset                        183 B         102 kB
+├ ƒ /api/users/[id]/role                   183 B         102 kB
+├ ƒ /audit                                 183 B         102 kB
+├ ƒ /calendar                            1.33 kB         107 kB
+├ ƒ /gear                                1.61 kB         107 kB
+├ ƒ /login                               1.09 kB         103 kB
+├ ƒ /sessions/[id]                       1.61 kB         107 kB
+├ ƒ /students                              167 B         106 kB
+└ ƒ /students/[id]                         167 B         106 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/245-e88309deb53b2e2f.js         46 kB
+  ├ chunks/95df44d9-7e1bacbab267abd2.js  54.2 kB
+  └ other shared chunks (total)          1.94 kB
+
+
+ƒ  (Dynamic)  server-rendered on demand
+
+(node:30848) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:32824) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22644) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:35188) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24196) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:20916) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:34848) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51440) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57832) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:35528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:34892) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7952) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51632) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:27544) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:48800) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:51332) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:38204) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22920) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:56528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:660) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49480) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15364) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57816) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:57300) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:46852) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:48304) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14216) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:53836) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:55996) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

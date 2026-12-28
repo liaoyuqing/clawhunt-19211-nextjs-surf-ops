@@ -1,0 +1,195 @@
+{
+  "kind": "acceptance",
+  "schema": "19211.acceptance.v1",
+  "generatedAt": "2026-12-28T19:03:30.122Z",
+  "variant": "reference",
+  "label": "参考解（solution overlay）",
+  "buildOk": true,
+  "buildStatus": 0,
+  "buildMs": 69576,
+  "readyMs": 15330,
+  "durationMs": 130511,
+  "error": null,
+  "total": 25,
+  "passed": 25,
+  "failed": 0,
+  "ok": true,
+  "failedCases": [],
+  "cases": [
+    {
+      "id": "R-01",
+      "ac": "AC2",
+      "title": "种子旧功能：54 课次、筛选、24 学员、22 件装备、健康检查",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "R-02",
+      "ac": "AC2",
+      "title": "页面渲染：登录、周历、学员档案、装备、课次详情、审计页",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "R-03",
+      "ac": "AC2",
+      "title": "合成登录与鉴权：错误账号 401，未登录 401，退出登录",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "S-01",
+      "ac": "AC1-AC4",
+      "title": "课次创建：教练/沙滩半开区间冲突 409、相邻可衔接、学员越权 403",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "S-02",
+      "ac": "AC4",
+      "title": "排期输入校验、过去禁建与 requestId 幂等",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "S-03",
+      "ac": "AC1-AC4",
+      "title": "容量调整边界与改派教练：冲突 409、已报名保留、开课后禁改",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "S-04",
+      "ac": "AC1-AC4",
+      "title": "周模板：修改不回溯已生成周；已生成周不重复加课；下一周用新模板",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "E-01",
+      "ac": "AC1-AC4",
+      "title": "报名规则：等级门槛、容量自动候补、重复 409、只能本人报名、取消课次不可报",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "E-02",
+      "ac": "AC4",
+      "title": "并发报名：不超容量、不超卖候补，重复请求只成一单",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "E-03",
+      "ac": "AC4",
+      "title": "候补邀约：先确认先得、满座确认 409、邀约不锁座、仅前台邀约、非本人不可确认",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "E-04",
+      "ac": "AC4",
+      "title": "邀约过期自动递补；有效期不晚于开课；过期确认 409",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "E-05",
+      "ac": "AC4",
+      "title": "拒约递补、退课释放席次、前台可代操作、非本人取消 403",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "G-01",
+      "ac": "AC1-AC4",
+      "title": "装备发放：仅装备员、仅已确认课次、待修/报废拦截、在租禁改状态、修复后可发",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "G-02",
+      "ac": "AC1-AC4",
+      "title": "装备占用半开区间：重叠 409，相邻课次可衔接",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "G-03",
+      "ac": "AC4",
+      "title": "并发领用同一装备：仅一笔成功，其余 409，租约恰好一条",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "G-04",
+      "ac": "AC1-AC4",
+      "title": "归还验收：损坏转待修并拦截再发，遗失转赔偿待结算；仅装备员可操作",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "W-01",
+      "ac": "AC1-AC4",
+      "title": "天气/浪况取消：角色与归属、依据与观测时刻校验、已发生禁改、已取消不可再操作",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "W-02",
+      "ac": "AC1-AC4",
+      "title": "自动改约：同等级最早可用新席、释旧席、装备改绑与免超时、候补不占名额、整单幂等",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "W-03",
+      "ac": "AC1-AC4",
+      "title": "无可用新席：转待改约且不占名额、候补不获席、装备免超时",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "W-04",
+      "ac": "AC4",
+      "title": "改约去重：学员已在更早候选有有效报名时跳到下一候选，不重复占两席",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "P-01",
+      "ac": "AC1-AC4",
+      "title": "超时押金：15 分钟宽限、不足一小时按一小时进位、每小时 500 分、封顶押金（板 2000、服 800）",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "P-02",
+      "ac": "AC1-AC4",
+      "title": "损坏部分扣款并转待修；遗失转赔偿待结算；天气免超时叠加",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "P-03",
+      "ac": "AC4",
+      "title": "押金结算幂等：同请求号串行/并发返回同一结果且只记一次流水；换号重复归还 409；发放幂等",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "A-01",
+      "ac": "AC1-AC4",
+      "title": "服务端逐动作鉴权与拒绝审计：越权、校验失败都留痕，审计仅店长可读",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "A-02",
+      "ac": "AC1-AC4",
+      "title": "角色变更即时生效并审计；学生/教练角色固定；审计表数据库级只追加",
+      "ok": true,
+      "error": null
+    }
+  ]
+}

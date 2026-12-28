@@ -1,0 +1,317 @@
+{
+  "kind": "pack",
+  "schema": "19211.pack.v1",
+  "ok": true,
+  "generatedAt": "2026-12-28T20:03:03.195Z",
+  "bundle": {
+    "task": "TASK.md",
+    "workspace": "workspace/",
+    "solution": "solution/",
+    "verifier": "grader/",
+    "rights": "rights/"
+  },
+  "suiteCases": 25,
+  "routeHandlers": 16,
+  "fileCounts": {
+    "workspace": 53,
+    "solution": 18,
+    "grader": 6,
+    "scripts": 8,
+    "rights": 3,
+    "reports": 20
+  },
+  "scannedTextFiles": 114,
+  "nodeModulesInstalledAtCheck": true,
+  "hygiene": {
+    "ok": true,
+    "hits": [],
+    "longShaPattern": "absent",
+    "lockfileExcludedFromTermScan": true
+  },
+  "checks": [
+    {
+      "name": "task:TASK.md",
+      "ok": true,
+      "detail": 14634
+    },
+    {
+      "name": "task:keyword:任务说明",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "task:keyword:参考解",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "task:keyword:verifier",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "task:keyword:授权",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "task:keyword:workspace/",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "readme:present",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/package.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/package-lock.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/tsconfig.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/next.config.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/layout.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/calendar/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/sessions/[id]/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/gear/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/students/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/audit/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/login/page.tsx",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/lib/db.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/lib/constants.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/lib/queries.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/lib/auth.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/lib/clock.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/api/sessions/route.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/api/test/reset/route.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/api/test/clock/route.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "workspace:workspace/app/api/students/route.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "solution:solution/lib/action.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "solution:solution/lib/domain.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "solution:route_handlers",
+      "ok": true,
+      "detail": 16
+    },
+    {
+      "name": "grader:grader/suite.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:grader/run-acceptance.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:grader/REVIEW.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:grader/README.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:grader/mutants.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:grader/alt/lib/domain.ts",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:scripts/check-repro.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:scripts/check-acceptance.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:scripts/check-discrimination.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:scripts/check-bundle.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "grader:scripts/check-rights.mjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:PROVENANCE.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:LICENSE-MIT.txt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:LICENSE-CC-BY-4.0.txt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "root:script:check:bundle",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "root:script:check:repro",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "root:script:check:acceptance",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "root:script:check:discrimination",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "root:script:check:rights",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "deps:runtime_allowlist",
+      "ok": true,
+      "detail": [
+        "next",
+        "react",
+        "react-dom"
+      ]
+    },
+    {
+      "name": "deps:dev_allowlist",
+      "ok": true,
+      "detail": [
+        "@types/node",
+        "@types/react",
+        "@types/react-dom",
+        "typescript"
+      ]
+    },
+    {
+      "name": "deps:lock_present",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "bundle:suite_cases",
+      "ok": true,
+      "detail": 25
+    },
+    {
+      "name": "hygiene:no_hits",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

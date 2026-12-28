@@ -1,0 +1,17 @@
+{
+  "name": "haiyan-surf-19211-bundle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "海盐冲浪俱乐部 · Next.js 全栈功能开发题包（任务说明、初始 workspace、参考解、verifier、授权）",
+  "scripts": {
+    "check:bundle": "node scripts/check-bundle.mjs",
+    "check:repro": "node scripts/check-repro.mjs",
+    "check:acceptance": "node scripts/check-acceptance.mjs",
+    "check:discrimination": "node scripts/check-discrimination.mjs",
+    "check:rights": "node scripts/check-rights.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

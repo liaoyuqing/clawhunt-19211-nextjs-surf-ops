@@ -1,0 +1,138 @@
+{
+  "kind": "rights",
+  "schema": "19211.rights.v1",
+  "ok": true,
+  "generatedAt": "2026-12-28T20:03:05.726Z",
+  "licenses": {
+    "code": "MIT",
+    "task_data_docs": "CC BY 4.0"
+  },
+  "ai_training_allowed": true,
+  "third_party_assets": "none",
+  "synthetic_only": true,
+  "dependencies": {
+    "next": {
+      "version": "15.5.31",
+      "license": "MIT"
+    },
+    "react": {
+      "version": "19.1.10",
+      "license": "MIT"
+    },
+    "react-dom": {
+      "version": "19.1.10",
+      "license": "MIT"
+    },
+    "@types/node": {
+      "version": "22.10.5",
+      "license": "MIT"
+    },
+    "@types/react": {
+      "version": "19.0.7",
+      "license": "MIT"
+    },
+    "@types/react-dom": {
+      "version": "19.0.4",
+      "license": "MIT"
+    },
+    "typescript": {
+      "version": "5.7.3",
+      "license": "Apache-2.0"
+    }
+  },
+  "checks": [
+    {
+      "name": "rights:provenance_exists",
+      "ok": true,
+      "detail": 2634
+    },
+    {
+      "name": "rights:provenance:合成",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:MIT",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:CC BY 4.0",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:AI 模型训练",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:评测",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:改写",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:node:sqlite",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:独立性",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:provenance:修改记录",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:mit_text",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:cc_text",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:cc_training_permission",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:task_mentions_license",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:readme_mentions_license",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:no_prisma_playwright_vitest",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "rights:deps_documented",
+      "ok": true,
+      "detail": [
+        "next",
+        "react",
+        "react-dom",
+        "@types/node",
+        "@types/react",
+        "@types/react-dom",
+        "typescript"
+      ]
+    }
+  ]
+}

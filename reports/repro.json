@@ -1,0 +1,363 @@
+{
+  "kind": "repro",
+  "schema": "19211.repro.v1",
+  "generatedAt": "2026-12-28T19:09:10.591Z",
+  "ok": true,
+  "fixedNow": "2026-03-10T00:00:00.000Z",
+  "comparedFingerprint": true,
+  "fingerprint": "571bc255a67f0d212a2517b13f2a1dbdec7fd80f0d79a4d03885bf74cca4b81e",
+  "runs": [
+    {
+      "label": "run1",
+      "ok": true,
+      "buildMs": 79674,
+      "readyMs": 5653,
+      "fingerprint": "571bc255a67f0d212a2517b13f2a1dbdec7fd80f0d79a4d03885bf74cca4b81e",
+      "counts": {
+        "sessions": 54,
+        "gear": 22,
+        "students": 24,
+        "audit": 1
+      },
+      "error": null,
+      "checks": [
+        {
+          "name": "manager_login",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "test_reset_fixed_clock",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "health_ok",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_sessions_api",
+          "ok": true,
+          "detail": 54
+        },
+        {
+          "name": "old_gear_api",
+          "ok": true,
+          "detail": 22
+        },
+        {
+          "name": "old_students_api",
+          "ok": true,
+          "detail": 24
+        },
+        {
+          "name": "old_audit_api",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/login",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/calendar",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/gear",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/students",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/students/101",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/sessions/1",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/audit",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/audit manager",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/templates",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:PATCH /api/templates/1",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/schedule/generate",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:PATCH /api/sessions/1/capacity",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/reassign",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/cancel",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/enroll",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/invite",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/confirm",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/decline",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/cancel",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/gear/1/status",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/rentals",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/rentals/1/return",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/users/2/role",
+          "ok": true,
+          "detail": 501
+        }
+      ]
+    },
+    {
+      "label": "run2",
+      "ok": true,
+      "buildMs": 188572,
+      "readyMs": 3353,
+      "fingerprint": "571bc255a67f0d212a2517b13f2a1dbdec7fd80f0d79a4d03885bf74cca4b81e",
+      "counts": {
+        "sessions": 54,
+        "gear": 22,
+        "students": 24,
+        "audit": 1
+      },
+      "error": null,
+      "checks": [
+        {
+          "name": "manager_login",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "test_reset_fixed_clock",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "health_ok",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_sessions_api",
+          "ok": true,
+          "detail": 54
+        },
+        {
+          "name": "old_gear_api",
+          "ok": true,
+          "detail": 22
+        },
+        {
+          "name": "old_students_api",
+          "ok": true,
+          "detail": 24
+        },
+        {
+          "name": "old_audit_api",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/login",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/calendar",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/gear",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/students",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/students/101",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/sessions/1",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/audit",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "old_page:/audit manager",
+          "ok": true,
+          "detail": 200
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/templates",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:PATCH /api/templates/1",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/schedule/generate",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:PATCH /api/sessions/1/capacity",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/reassign",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/cancel",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/enroll",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/sessions/1/invite",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/confirm",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/decline",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/enrollments/1/cancel",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/gear/1/status",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/rentals",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/rentals/1/return",
+          "ok": true,
+          "detail": 501
+        },
+        {
+          "name": "new_not_implemented:POST /api/users/2/role",
+          "ok": true,
+          "detail": 501
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.next/
+data/
+workspace/node_modules/
+workspace/.next/
+workspace/data/
+workspace/tsconfig.tsbuildinfo
+reports/logs/*-server.log
+.tmp/
