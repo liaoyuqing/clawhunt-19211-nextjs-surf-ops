@@ -30,7 +30,8 @@ export function materializeVariant(name, appDir) {
   if (spec.mutant) {
     const m = spec.mutant;
     const target = path.join(appDir, m.file);
-    const src = fs.readFileSync(target, "utf8");
+    // 防御 Windows core.autocrlf=true 的 CRLF 检出：统一为 LF 后再做缺陷注入，再写回 LF。
+    const src = fs.readFileSync(target, "utf8").replace(/\r\n/g, "\n");
     if (!src.includes(m.find)) throw new Error("缺陷替换串未命中: " + m.id);
     fs.writeFileSync(target, src.replace(m.find, m.replace), "utf8");
   }

@@ -7,3 +7,18 @@ workspace/data/
 workspace/tsconfig.tsbuildinfo
 reports/logs/*-server.log
 .tmp/
+# 平台与交付过程元数据：只保留在交付机 work 目录，不进入公开仓库
+/REQUIREMENT.md
+/problem.json
+/session-id.txt
+/REVIEW.md
+/HANDOFF.md
+/BLOCKER.md
+/REVIEW-ROUND-*.md
+/rework-*.txt
+/assets.json
+/*-assets.json
+/precheck*.json
+/status*.json
+/submit*.json
+/pq-*.log

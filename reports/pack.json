@@ -1,8 +1,8 @@
 {
   "kind": "pack",
-  "schema": "19211.pack.v1",
+  "schema": "19211.pack.v2",
   "ok": true,
-  "generatedAt": "2026-12-28T20:03:03.195Z",
+  "generatedAt": "2026-12-28T20:49:30.704Z",
   "bundle": {
     "task": "TASK.md",
     "workspace": "workspace/",
@@ -20,8 +20,13 @@
     "rights": 3,
     "reports": 20
   },
-  "scannedTextFiles": 114,
-  "nodeModulesInstalledAtCheck": true,
+  "scannedTextFiles": 109,
+  "nodeModulesInstalledAtCheck": false,
+  "scannedBy": "git-ls-files",
+  "internalMetadata": {
+    "tracked": [],
+    "policy": "excluded: REQUIREMENT/problem/session-id/REVIEW/HANDOFF/BLOCKER/assets/rework/precheck/status/submit/pq logs"
+  },
   "hygiene": {
     "ok": true,
     "hits": [],
@@ -29,6 +34,61 @@
     "lockfileExcludedFromTermScan": true
   },
   "checks": [
+    {
+      "name": "gitignore:has:/REQUIREMENT.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/problem.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/session-id.txt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/REVIEW.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/HANDOFF.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/BLOCKER.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/assets.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "gitignore:has:/*-assets.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "hygiene:internal_metadata_not_tracked",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "hygiene:internal_metadata_ignored_locally",
+      "ok": true,
+      "detail": "present & ignored: problem.json,REQUIREMENT.md,REVIEW.md,session-id.txt"
+    },
+    {
+      "name": "hygiene:gitattributes_lf",
+      "ok": true,
+      "detail": null
+    },
     {
       "name": "task:TASK.md",
       "ok": true,
@@ -312,6 +372,11 @@
       "name": "hygiene:no_hits",
       "ok": true,
       "detail": null
+    },
+    {
+      "name": "hygiene:git_head_secret_free",
+      "ok": true,
+      "detail": "no matches"
     }
   ]
 }
