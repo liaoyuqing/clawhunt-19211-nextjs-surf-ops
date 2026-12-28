@@ -1,7 +1,7 @@
    ▲ Next.js 15.5.31
 
    Creating an optimized production build ...
- ✓ Compiled successfully in 26.4s
+ ✓ Compiled successfully in 15.8s
    Skipping linting
    Checking validity of types ...
    Collecting page data ...
@@ -14,84 +14,82 @@
    Collecting build traces ...
 
 Route (app)                                 Size  First Load JS
-┌ ƒ /                                      167 B         106 kB
-├ ƒ /_not-found                            988 B         103 kB
-├ ƒ /api/audit                             183 B         102 kB
-├ ƒ /api/auth/login                        183 B         102 kB
-├ ƒ /api/auth/logout                       183 B         102 kB
-├ ƒ /api/enrollments/[id]/cancel           183 B         102 kB
-├ ƒ /api/enrollments/[id]/confirm          183 B         102 kB
-├ ƒ /api/enrollments/[id]/decline          183 B         102 kB
-├ ƒ /api/gear                              183 B         102 kB
-├ ƒ /api/gear/[id]/status                  183 B         102 kB
-├ ƒ /api/health                            183 B         102 kB
-├ ƒ /api/me                                183 B         102 kB
-├ ƒ /api/rentals                           183 B         102 kB
-├ ƒ /api/rentals/[id]/return               183 B         102 kB
-├ ƒ /api/schedule/generate                 183 B         102 kB
-├ ƒ /api/sessions                          183 B         102 kB
-├ ƒ /api/sessions/[id]                     183 B         102 kB
-├ ƒ /api/sessions/[id]/cancel              183 B         102 kB
-├ ƒ /api/sessions/[id]/capacity            183 B         102 kB
-├ ƒ /api/sessions/[id]/enroll              183 B         102 kB
-├ ƒ /api/sessions/[id]/invite              183 B         102 kB
-├ ƒ /api/sessions/[id]/reassign            183 B         102 kB
-├ ƒ /api/students                          183 B         102 kB
-├ ƒ /api/templates                         183 B         102 kB
-├ ƒ /api/templates/[id]                    183 B         102 kB
-├ ƒ /api/test/clock                        183 B         102 kB
-├ ƒ /api/test/reset                        183 B         102 kB
-├ ƒ /api/users/[id]/role                   183 B         102 kB
-├ ƒ /audit                                 183 B         102 kB
+┌ ƒ /                                      168 B         106 kB
+├ ƒ /_not-found                            989 B         103 kB
+├ ƒ /api/audit                             186 B         102 kB
+├ ƒ /api/auth/login                        186 B         102 kB
+├ ƒ /api/auth/logout                       186 B         102 kB
+├ ƒ /api/enrollments/[id]/cancel           186 B         102 kB
+├ ƒ /api/enrollments/[id]/confirm          186 B         102 kB
+├ ƒ /api/enrollments/[id]/decline          186 B         102 kB
+├ ƒ /api/gear                              186 B         102 kB
+├ ƒ /api/gear/[id]/status                  186 B         102 kB
+├ ƒ /api/health                            186 B         102 kB
+├ ƒ /api/me                                186 B         102 kB
+├ ƒ /api/rentals                           186 B         102 kB
+├ ƒ /api/rentals/[id]/return               186 B         102 kB
+├ ƒ /api/schedule/generate                 186 B         102 kB
+├ ƒ /api/sessions                          186 B         102 kB
+├ ƒ /api/sessions/[id]                     186 B         102 kB
+├ ƒ /api/sessions/[id]/cancel              186 B         102 kB
+├ ƒ /api/sessions/[id]/capacity            186 B         102 kB
+├ ƒ /api/sessions/[id]/enroll              186 B         102 kB
+├ ƒ /api/sessions/[id]/invite              186 B         102 kB
+├ ƒ /api/sessions/[id]/reassign            186 B         102 kB
+├ ƒ /api/students                          186 B         102 kB
+├ ƒ /api/templates                         186 B         102 kB
+├ ƒ /api/templates/[id]                    186 B         102 kB
+├ ƒ /api/test/clock                        186 B         102 kB
+├ ƒ /api/test/reset                        186 B         102 kB
+├ ƒ /api/users/[id]/role                   186 B         102 kB
+├ ƒ /audit                                 186 B         102 kB
 ├ ƒ /calendar                            1.33 kB         107 kB
-├ ƒ /gear                                1.61 kB         107 kB
+├ ƒ /gear                                1.62 kB         107 kB
 ├ ƒ /login                               1.09 kB         103 kB
-├ ƒ /sessions/[id]                       1.61 kB         107 kB
-├ ƒ /students                              167 B         106 kB
-└ ƒ /students/[id]                         167 B         106 kB
+├ ƒ /sessions/[id]                       1.62 kB         107 kB
+├ ƒ /students                              168 B         106 kB
+└ ƒ /students/[id]                         168 B         106 kB
 + First Load JS shared by all             102 kB
-  ├ chunks/245-e88309deb53b2e2f.js         46 kB
-  ├ chunks/95df44d9-7e1bacbab267abd2.js  54.2 kB
+  ├ chunks/496-4f930be1b264d0c3.js         46 kB
+  ├ chunks/8ab651a8-c696568a1a39653a.js  54.2 kB
   └ other shared chunks (total)          1.94 kB
 
 
 ƒ  (Dynamic)  server-rendered on demand
 
-(node:26852) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:25296) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:14696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:40268) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:26960) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:51168) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:39908) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:28096) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:27688) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:34972) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:22424) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:13792) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:5032) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:2380) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:18288) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:49320) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:2996) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:60188) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:22608) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:39964) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:5232) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:40340) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:52676) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:60080) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:39912) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:39212) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:34848) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:30724) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:10036) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:18616) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:5448) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:27572) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:20868) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:31636) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)
-(node:40416) ExperimentalWarning: SQLite is an experimental feature and might change at any time
-(Use `node --trace-warnings ...` to show where the warning was created)
-(node:36528) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(node:35828) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 (Use `node --trace-warnings ...` to show where the warning was created)

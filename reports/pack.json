@@ -2,7 +2,7 @@
   "kind": "pack",
   "schema": "19211.pack.v2",
   "ok": true,
-  "generatedAt": "2026-12-28T20:49:30.704Z",
+  "generatedAt": "2026-12-28T20:51:51.571Z",
   "bundle": {
     "task": "TASK.md",
     "workspace": "workspace/",
@@ -82,7 +82,7 @@
     {
       "name": "hygiene:internal_metadata_ignored_locally",
       "ok": true,
-      "detail": "present & ignored: problem.json,REQUIREMENT.md,REVIEW.md,session-id.txt"
+      "detail": "none present"
     },
     {
       "name": "hygiene:gitattributes_lf",
